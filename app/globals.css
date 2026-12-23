@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #070709;
+  --color-foreground: #F8F8F8;
+  --color-card: #111115;
+  --color-card-border: #1F1F26;
+  --color-crimson: #E11D48;
+  --color-crimson-dark: #9F1239;
+  --color-crimson-glow: rgba(225, 29, 72, 0.2);
+}
+
+:root {
+  --background: #070709;
+  --foreground: #F8F8F8;
+  --card: #111115;
+  --card-border: #1F1F26;
+  --crimson: #E11D48;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070709;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F1F26;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E11D48;
+}
+
+/* Glassmorphism & Gloom effects */
+.glow-red {
+  box-shadow: 0 0 15px 2px rgba(225, 29, 72, 0.15);
+}
+
+.crimson-gradient {
+  background: linear-gradient(135deg, #E11D48 0%, #9F1239 100%);
+}
+
+.card-tactical {
+  background: #111115;
+  border: 1px solid #1F1F26;
+  border-radius: 0.5rem;
+}
+
+.text-glow-crimson {
+  text-shadow: 0 0 10px rgba(225, 29, 72, 0.5);
+}
